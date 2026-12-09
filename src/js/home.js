@@ -45,6 +45,6 @@ startButton.addEventListener('click', () => {
         return;
     }
 
-    alert(`Olá, ${userData.name}! Sua personalização está salva. Em breve sua jornada começará!`);
+    window.location.href = './carta.html';
 
 });
