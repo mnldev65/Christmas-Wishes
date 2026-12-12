@@ -144,7 +144,7 @@
     pointer-events: auto;
 }
 
-.conatiner-mobile {
+.container-mobile {
     background-image: url("../../assets/image/background/pexels-lebele-14683591.jpg");
     background-size: cover;
     background-position: center;
@@ -168,7 +168,7 @@
     flex-direction: column;
     margin: 0 auto;
     position: relative;
-    top: 12px;
+    top: 16px;
 }
 
 .intro-decoration {
@@ -198,4 +198,34 @@
     width: 50px;
     height: auto;
     margin: 0 auto;
+}
+
+.presents-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.btn-presents {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: transparent;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.gift-img {
+    width: 100px;
+    height: auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+.gift-img:hover {
+    transform: scale(1.1);
 }
