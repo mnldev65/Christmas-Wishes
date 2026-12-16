@@ -18,14 +18,8 @@
 
             <h1 class="logoTitle">Christmas Wishes</h1>
 
-            <button 
-                class="btn-menu"
-                id="btnMenu"
-                type="button"
-                aria-label="Abrir menu"
-                aria-expanded="false"
-                aria-controls="container-itensMenu"
-            >
+            <button class="btn-menu" id="btnMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="container-itensMenu">
                 <img src="./assets/image/decoracao/menu-bar.png" class="menu-bar" alt="menu-bar">
             </button>
         </div>
@@ -43,8 +37,45 @@
                 <li class="navItem">
                     <a href="about.html">Sobre</a>
                 </li>
+
+                <li class="navItem">
+                    <a href="https://www.google.com">Sair</a>
+                </li>
             </ul>
         </nav>
+
+        <section class="menu" id="container-itensMenu">
+            <div class="menu-header">
+                <h2 class="navTitle">Menu</h2>
+            </div>
+            <ul class="navList-mobile">
+                <li class="itensMenu">
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="itensMenu">
+                    <a href="create-character.html">
+                        Escolha o Personagem
+                    </a>
+                </li>
+
+                <li class="itensMenu">
+                    <a href="about.html">
+                        Sobre
+                    </a>
+                </li>
+
+                <li class="itensMenu">
+                    <a href="login.html">
+                        Sair
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <div class="overlay" id="overlay"></div>
     </header>
 
     <main class="container">
@@ -92,8 +123,8 @@
                     </a>
                 </li>
 
-                <li class="itensMenu">
-                    <a href="login.html">
+                <li class="itensMenu" id="saida">
+                    <a href="#">
                         Sair
                     </a>
                 </li>

@@ -194,3 +194,283 @@
 .iniciar-btn:hover {
     background-color: #8B1A1A;
 }
+
+
+@media (min-width: 700px) {
+
+    .header {
+        height: 100px;
+        justify-content: space-between;
+        padding: 0 5%;
+    }
+
+    .logo {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .logobonecoImage {
+        width: 90px;
+    }
+
+    .logoTitle {
+        font-size: 27px;
+        right: 0;
+    }
+
+    .container-mobile {
+        min-height: calc(100vh - 100px);
+        padding: 55px 6%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        align-content: center;
+        align-items: center;
+        column-gap: 35px;
+        row-gap: 20px;
+    }
+
+    .titleandsub {
+        grid-column: 1;
+        grid-row: 1;
+        align-items: flex-start;
+        margin-top: 0;
+    }
+
+    .title {
+        font-size: 48px;
+        text-align: left;
+        margin-top: 0;
+    }
+
+    .titleandsub .intro-text {
+        text-align: left;
+        font-size: 22px;
+    }
+
+    .Image-intro {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        width: 100%;
+        max-width: 480px;
+        height: auto;
+        margin: 0 auto;
+        object-fit: contain;
+    }
+
+    .container-mobile > .intro-text {
+        grid-column: 1;
+        grid-row: 2;
+        max-width: 480px;
+        font-size: 21px;
+        line-height: 1.6;
+        text-align: left;
+        margin-top: 0;
+    }
+
+    .iniciar-btn {
+        grid-column: 1;
+        grid-row: 3;
+        justify-self: start;
+        min-width: 190px;
+        padding: 14px 25px;
+        font-size: 19px;
+        margin-top: 10px;
+    }
+
+    .btn-menu {
+        display: flex;
+    }
+
+    .navBar {
+        display: none;
+    }
+}
+
+@media (min-width: 1000px) {
+
+    .header {
+        padding: 0 5%;
+        justify-content: space-between;
+    }
+
+    .logo {
+        gap: 18px;
+    }
+
+    .logobonecoImage {
+        width: 100px;
+    }
+
+    .logoTitle {
+        font-size: 30px;
+    }
+
+    .navBar {
+        display: flex;
+        align-items: center;
+    }
+
+    .navList {
+        display: flex;
+        align-items: center;
+        list-style: none;
+        gap: 30px;
+    }
+
+    .navItem a {
+        color: #F5EAD5;
+        text-decoration: none;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 20px;
+        font-weight: 700;
+        transition: color 0.2s ease;
+    }
+
+    .navItem a:hover {
+        color: #D6B875;
+    }
+
+    .btn-menu {
+        display: none;
+    }
+
+    .menu,
+    .overlay {
+        display: none;
+    }
+
+    .container-mobile {
+        padding: 65px 9%;
+        column-gap: 65px;
+    }
+
+    .title {
+        font-size: 62px;
+    }
+
+    .titleandsub .intro-text {
+        font-size: 25px;
+    }
+
+    .container-mobile > .intro-text {
+        font-size: 23px;
+        max-width: 520px;
+    }
+
+    .Image-intro {
+        max-width: 560px;
+    }
+
+    .iniciar-btn {
+        min-width: 210px;
+        padding: 15px 30px;
+        font-size: 20px;
+        transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .iniciar-btn:hover {
+        background-color: #8B1A1A;
+        transform: translateY(-3px);
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 16px;
+    }
+
+    .logobonecoImage {
+        width: 85px;
+    }
+
+    .logoTitle {
+        position: static;
+        color: #F5EAD5;
+        font-size: 27px;
+        white-space: nowrap;
+    }
+
+    .btn-menu {
+        display: none;
+    }
+
+    .navBar {
+        display: flex;
+        align-items: center;
+    }
+
+    .navList {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: clamp(18px, 2vw, 32px);
+        list-style: none;
+    }
+
+    .navItem a {
+        position: relative;
+        display: inline-block;
+        padding: 8px 0;
+        color: #F5EAD5;
+        text-decoration: none;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 20px;
+        font-weight: 600;
+        transition: color 0.25s ease;
+    }
+
+    .navItem a:hover {
+        color: #D6B875;
+    }
+
+    .navItem a::after {
+        content: "";
+        position: absolute;
+
+        left: 0;
+        bottom: 0;
+
+        width: 0;
+        height: 1px;
+
+        background-color: #D6B875;
+
+        transition: width 0.25s ease;
+    }
+
+    .navItem a:hover::after {
+        width: 100%;
+    }
+
+    .navItem a[aria-current="page"] {
+        color: #D6B875;
+    }
+
+    .navItem a[aria-current="page"]::after {
+        width: 100%;
+    }
+
+    .navItem a:focus-visible {
+        outline: 2px solid #D6B875;
+        outline-offset: 5px;
+    }
+
+    .menu,
+    .overlay {
+        display: none;
+    }
+}
+
+@media (min-width: 1400px) {
+
+    .container-mobile {
+        padding-left: max(9%, calc((100% - 1250px) / 2));
+        padding-right: max(9%, calc((100% - 1250px) / 2));
+    }
+
+    .Image-intro {
+        max-width: 620px;
+    }
+}

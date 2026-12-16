@@ -26,3 +26,20 @@ document.addEventListener('keydown', (event) => {
         btnMenu.setAttribute('aria-expanded', 'false');
     }
 });
+
+const exitLink = document.getElementById('saida');
+
+if (exitLink) {
+    exitLink.addEventListener('click', (event) => {
+        event.preventDefault();
+
+        const confirmation = confirm(
+            'Deseja sair desta página e voltar ao início? ' +
+            'Sua personalização continuará salva neste navegador.'
+        );
+
+        if (confirmation) {
+            window.location.href = 'https://www.google.com';
+        }
+    });
+}
