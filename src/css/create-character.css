@@ -327,7 +327,60 @@
 }
 
 @media (min-width: 600px) {
+    .container {
+        padding: 50px 35px;
+    }
 
+    .character-section {
+        max-width: 780px;
+        padding: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+
+    .section-heading p {
+        font-size: 17px;
+    }
+
+    .name-container label {
+        font-size: 18px;
+    }
+
+    .character-container legend {
+        font-size: 19px;
+    }
+
+    .character-options {
+        gap: 25px;
+    }
+
+    .character-card {
+        height: auto;
+        min-height: 260px;
+        padding: 20px;
+    }
+
+    .character-image {
+        max-width: 190px;
+        height: 180px;
+    }
+
+    .character-name {
+        font-size: 25px;
+    }
+
+    .form-buttons {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .back-btn,
+    .confirm-btn {
+        padding: 13px 25px;
+        font-size: 17px;
+    }
 }
 
 @media (min-width: 900px) {
@@ -429,5 +482,85 @@
     .menu,
     .overlay {
         display: none;
+    }
+
+    .container {
+        padding: 60px 40px;
+    }
+
+    .character-section {
+        max-width: 950px;
+        padding: 50px 65px;
+        border-radius: 14px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 44px;
+    }
+
+    .section-heading p {
+        font-size: 19px;
+    }
+
+    .name-container {
+        margin-bottom: 35px;
+    }
+
+    .name-container label {
+        font-size: 19px;
+    }
+
+    .name-container input {
+        padding: 15px;
+        font-size: 17px;
+    }
+
+    .character-container legend {
+        font-size: 21px;
+        margin-bottom: 22px;
+    }
+
+    .character-options {
+        gap: 30px;
+    }
+
+    .character-card .character-image {
+        width: 120px;
+        max-width: 120px;
+        height: 120px;
+        max-height: 120px;
+        object-fit: contain;
+        margin-bottom: 8px;
+        flex-shrink: 0;
+    }
+
+    .character-card {
+        min-height: 220px;
+        height: auto;
+        justify-content: center;
+        gap: 5px;
+    }
+    
+    .character-name {
+        font-size: 29px;
+    }
+
+    .form-message {
+        font-size: 16px;
+    }
+
+    .form-buttons {
+        margin-top: 20px;
+        gap: 22px;
+    }
+
+    .back-btn,
+    .confirm-btn {
+        padding: 14px 30px;
+        font-size: 18px;
     }
 }

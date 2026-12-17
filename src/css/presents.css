@@ -146,10 +146,11 @@
 
 .container-mobile {
     background-image: url("../../assets/image/background/pexels-lebele-14683591.jpg");
+    background-color: rgba(0,0,0,0.6);
+    background-blend-mode: darken;
     background-size: cover;
     background-position: center;
     height: 100vh;
-    opacity: 0.9;
 }
 
 .presents-intro {
@@ -231,7 +232,17 @@
 }
 
 @media (min-width: 600px) {
+    .presents-intro {
+        top: 45px;
+    }
 
+    .presents-section {
+        margin-top: 75px;
+    }
+
+    .btn-presents {
+        cursor: pointer;
+    }
 }
 
 @media (min-width: 900px) {
