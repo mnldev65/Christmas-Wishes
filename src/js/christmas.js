@@ -69,11 +69,9 @@ function revealTree(index) {
     };
 
     asciiTreeElement.src = selectedTree.file;
-
     asciiTreeElement.title = selectedTree.name;
 
     selectionSection.hidden = true;
-
     revealSection.hidden = false;
 
     window.scrollTo({
@@ -151,8 +149,86 @@ function adjustTreeSize() {
         align-items: center;
     `;
 
-    wrapper.style.width = 'max-content';
-    wrapper.style.height = 'max-content';
+    wrapper.style.cssText = `
+        width: max-content;
+        height: max-content;
+        position: relative;
+        flex-shrink: 0;
+        transform-origin: center center;
+    `;
+
+    const animationStyle = treeDocument.createElement('style');
+
+    animationStyle.textContent = `
+        #tree-wrapper {
+            animation: revealTree 3s ease-out forwards;
+        }
+
+        #tree-wrapper::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+
+            background: linear-gradient(
+                110deg,
+                transparent 35%,
+                rgba(255, 239, 190, 0.65) 50%,
+                transparent 65%
+            );
+
+            background-size: 250% 100%;
+            background-repeat: no-repeat;
+
+            mix-blend-mode: screen;
+            opacity: 0;
+
+            animation: treeShimmer 2.5s ease-in-out 3.2s 2;
+        }
+
+        @keyframes revealTree {
+            from {
+                clip-path: inset(100% 0 0 0);
+                opacity: 0.2;
+            }
+
+            to {
+                clip-path: inset(0 0 0 0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes treeShimmer {
+            0% {
+                background-position: 100% 0;
+                opacity: 0;
+            }
+
+            30% {
+                opacity: 0.8;
+            }
+
+            70% {
+                opacity: 0.8;
+            }
+
+            100% {
+                background-position: -100% 0;
+                opacity: 0;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            #tree-wrapper,
+            #tree-wrapper::after {
+                animation: none !important;
+                clip-path: none !important;
+                opacity: 1 !important;
+            }
+        }
+    `;
+
+    treeDocument.head.appendChild(animationStyle);
 
     const contentWidth = wrapper.scrollWidth;
     const contentHeight = wrapper.scrollHeight;
@@ -176,6 +252,4 @@ function adjustTreeSize() {
     );
 
     wrapper.style.transform = `scale(${scale})`;
-    wrapper.style.transformOrigin = 'center center';
-    wrapper.style.flexShrink = '0';
 }
